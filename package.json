@@ -4,7 +4,8 @@
   "description": "A simple counter app module 323",
   "scripts": {
     "dev": "webpack serve --mode development",
-    "build": "webpack --mode production"
+    "build": "webpack --mode production",
+    "test": "jest"
   },
   "browserslist": "> 0.25%, not dead",
   "author": "Sebastian Keable",
@@ -14,6 +15,7 @@
     "@babel/preset-env": "^7.20.2",
     "babel-loader": "^9.1.0",
     "hyperscript-helpers": "^3.0.3",
+    "jest": "^30.2.0",
     "ramda": "^0.28.0",
     "virtual-dom": "^2.1.1",
     "webpack": "^5.75.0",
